@@ -1,0 +1,4 @@
+<FilesMatch "\.(sql|lock|txt)$">
+  Require all denied
+</FilesMatch>
+Options -Indexes
